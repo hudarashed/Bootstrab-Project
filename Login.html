@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Login</title>
+</head>
+  
+<body class="bg-light">
+<nav class="navbar bg-body-tertiary">
+
+    <a class=" ms-5 navbar-brand" href="#">
+      <img src="./imags/logo2.jpg" alt="logo" width="170px" height="50px">
+    </a>
+</nav>
+
+
+  <!-- Container -->
+   
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow p-4" style="max-width: 400px; width: 100%;">
+      
+      <!-- Title -->
+      <h4 class="text-center mb-3">Log in to Upwork</h4>
+
+      <!-- Login Form -->
+      <form id="loginForm" novalidate class="needs-validation">
+        <div class="mb-3">
+           <label for="loginEmail" class="form-label"></label>
+          <input type="text" class="form-control" id="loginEmail" placeholder=" Enter your email" required>
+          <div class="invalid-feedback">Please enter your correct email</div>
+          <div class="valid-feedback">Login Successful </div>
+        </div>
+
+        <button type="submit" class="btn btn-success w-100 mb-3">Continue</button>
+
+        <div class="text-center mb-3">or</div>
+
+        <button type="button" class="btn btn-outline-primary w-100 mb-2"> 
+          <i class="bi bi-google"></i> Continue with Google
+        </button>
+
+        <button type="button" class="btn btn-outline-dark w-100"> 
+          <i class="bi bi-apple"></i> Continue with Apple
+        </button>
+      </form>
+
+      <!-- Sign Up link -->
+      <div class="text-center mt-3">
+        <small>Don’t have an Upwork account?</small><br>
+        <a href="signup.html" class="btn btn-outline-success mt-2">Sign Up</a>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./jquery-3.7.1.min.js"></script>
+    <script src="bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>

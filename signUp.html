@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>signUp</title>
+
+</head>
+  
+<body>
+
+
+  <!-- Container -->
+   
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow p-4" style="max-width: 400px; width: 100%;">
+
+       <!-- Login Form -->
+      <form id="signupForm" novalidate class="needs-validation">
+      
+      <!-- Logo -->
+    <div class="logo text-center mb-4">
+      <img src="./imags/Upwork-logo.png" alt="Upwork" width="120">
+    </div>
+
+      <!-- Title -->
+      <h4 class="text-center mb-4">Let’s get started</h4>
+
+     
+        <!-- Email -->
+        <div class="mb-3 input-group">
+            <input id="email" type="email" class="form-control" placeholder="Enter work email" required>
+            <button type="button" class="btn btn-outline-success ms-2">Edit</button>
+            <div class="invalid-feedback">Please enter correct email</div>
+            <div class="valid-feedback"> Singup Successful </div>
+        </div>
+
+        <!-- Password -->
+        <div class="mb-3">
+            <input type="password" class="form-control" placeholder="Password" id="password" required>
+            <div class="invalid-feedback"> Please enter a password with at least 6 characters</div>
+            <div class="valid-feedback"> Singup Successful </div>
+            <!-- <button class="btn btn-outline-secondary" type="button" id="togglePassword"> </button> -->
+            
+        </div>
+       
+       <!-- Terms -->
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" id="terms" required>
+        <label class="form-check-label" for="terms">
+          Yes, I understand and agree to the <a href="#">Upwork Terms of Service</a>, 
+          including the <a href="#">User Agreement</a> and <a href="#">Privacy Policy</a>.
+        </label>
+      </div>
+
+        <!-- Button -->
+      <button type="submit" class="btn btn-success w-100">Sign up</button>
+
+        
+     
+
+      <!-- Login link -->
+      <div class="text-center mt-3">
+       <small>You already have an Upwork account? </small><br>
+        <a href="Login.html" class="btn btn-outline-success mt-2">Log in</a>
+      </div>
+      </form>
+    </div>
+  </div>
+ 
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="./jquery-3.7.1.min.js"></script>
+    <script src="bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
